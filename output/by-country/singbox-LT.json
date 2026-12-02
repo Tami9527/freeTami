@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇴 CO 01 - Tami"
+        "🇱🇹 LT 01 - Tami",
+        "🇱🇹 LT 02 - Tami"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇴 CO 01 - Tami"
+        "🇱🇹 LT 01 - Tami",
+        "🇱🇹 LT 02 - Tami"
       ],
       "url": "https://www.google.com/generate_204"
     },
