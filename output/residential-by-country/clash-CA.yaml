@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇿 KZ 01 - Tami
+- name: 🇨🇦 加拿大 (Canada) 01 (家宽) - Tami
   type: vless
-  server: 38.107.234.57
-  port: 8443
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  server: 184.107.141.234
+  port: 443
+  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 3h-kazakhstan1.09vpn.com
+  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
   network: ws
   ws-opts:
-    path: /vless/
+    path: /vless
     headers:
-      Host: 38.107.234.57
+      Host: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇿 KZ 01 - Tami
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - Tami
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇿 KZ 01 - Tami
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - Tami
 rules:
 - MATCH,PROXIES
