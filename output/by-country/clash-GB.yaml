@@ -5,61 +5,34 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - Tami
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 02 - Tami
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 03 - Tami
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: ios
-- name: 🇬🇧 英国 (United Kingdom) 04 - Tami
   type: ss
   server: 94.156.250.148
   port: 7001
   cipher: aes-256-gcm
   password: RexnBgU7EV5ADxG
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 05 - Tami
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+- name: 🇬🇧 英国 (United Kingdom) 02 - Tami
+  type: ss
+  server: 38.114.120.221
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 06 - Tami
+- name: 🇬🇧 英国 (United Kingdom) 03 - Tami
+  type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 04 - Tami
+  type: ss
+  server: leviko-gb2311.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 05 - Tami
   type: vless
   server: 57.129.131.200
   port: 4443
@@ -67,21 +40,14 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 07 - Tami
-  type: ss
-  server: 198.244.202.215
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 08 - Tami
+- name: 🇬🇧 英国 (United Kingdom) 06 - Tami
   type: ss
   server: 66.163.117.245
   port: 443
   cipher: chacha20-ietf-poly1305
   password: n87cM0Lv7Y3T
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 09 - Tami
+- name: 🇬🇧 英国 (United Kingdom) 07 - Tami
   type: vless
   server: 46.250.240.80
   port: 2053
@@ -92,26 +58,58 @@ proxies:
   reality-opts:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 10 - Tami
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  client-fingerprint: ios
+- name: 🇬🇧 英国 (United Kingdom) 08 - Tami
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 11 - Tami
+- name: 🇬🇧 英国 (United Kingdom) 09 - Tami
   type: vmess
-  server: 149.7.16.228
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: uk01a.anyco.vip
+  port: 443
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: www.bing.com
+  network: ws
+  ws-opts:
+    path: /ccLS/fsldse_192.m3u8
+    headers:
+      Host: www.bing.com
+- name: 🇬🇧 英国 (United Kingdom) 10 - Tami
+  type: vless
+  server: 104.26.2.143
+  port: 2087
+  uuid: 68175d39-eed0-41d1-9d29-92905b21ad39
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vyof056gf.954l4yy332.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vyof056gf.954l4yy332.workers.dev
+- name: 🇬🇧 英国 (United Kingdom) 11 - Tami
+  type: vless
+  server: 51.38.71.147
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
 - name: 🇬🇧 英国 (United Kingdom) 12 - Tami
   type: vless
   server: 46.250.240.80
@@ -123,7 +121,7 @@ proxies:
   reality-opts:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
   servername: www.cloudflare.com
-  client-fingerprint: ios
+  client-fingerprint: firefox
 - name: 🇬🇧 英国 (United Kingdom) 13 - Tami
   type: vless
   server: 51.38.71.147
@@ -135,137 +133,12 @@ proxies:
   servername: node-uk.connectsuite.org
 - name: 🇬🇧 英国 (United Kingdom) 14 - Tami
   type: ss
-  server: 66.163.117.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 15 - Tami
-  type: ss
-  server: 141.98.101.179
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 16 - Tami
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 17 - Tami
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-  servername: www.cloudflare.com
-  client-fingerprint: edge
-- name: 🇬🇧 英国 (United Kingdom) 18 - Tami
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 19 - Tami
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇬🇧 英国 (United Kingdom) 20 - Tami
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-  servername: www.cloudflare.com
-  client-fingerprint: edge
-- name: 🇬🇧 英国 (United Kingdom) 21 - Tami
-  type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 22 - Tami
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 23 - Tami
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-  servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇬🇧 英国 (United Kingdom) 24 - Tami
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-  servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇬🇧 英国 (United Kingdom) 25 - Tami
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 26 - Tami
-  type: ss
-  server: 198.244.201.129
+  server: 198.244.202.215
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 27 - Tami
+- name: 🇬🇧 英国 (United Kingdom) 15 - Tami
   type: vmess
   server: 142.202.51.42
   port: 1270
@@ -276,54 +149,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 28 - Tami
-  type: vmess
-  server: 149.7.16.228
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 29 - Tami
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: ios
-- name: 🇬🇧 英国 (United Kingdom) 30 - Tami
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 31 - Tami
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 32 - Tami
+- name: 🇬🇧 英国 (United Kingdom) 16 - Tami
   type: vmess
   server: 142.202.51.42
   port: 1270
@@ -334,73 +160,34 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 33 - Tami
-  type: ss
-  server: 141.98.101.178
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 34 - Tami
-  type: vmess
-  server: 149.7.16.228
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 35 - Tami
+- name: 🇬🇧 英国 (United Kingdom) 17 - Tami
   type: ss
   server: 141.98.101.181
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 36 - Tami
-  type: vmess
-  server: 149.7.16.228
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 37 - Tami
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 38 - Tami
+- name: 🇬🇧 英国 (United Kingdom) 18 - Tami
   type: ss
-  server: 198.244.202.215
+  server: leviko-gb7769.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 39 - Tami
+- name: 🇬🇧 英国 (United Kingdom) 19 - Tami
   type: vless
-  server: 46.250.250.149
-  port: 2053
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  server: 185.18.250.2
+  port: 443
+  uuid: 167d7768-2f0a-4f9d-86e0-81514362c189
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-  servername: www.cloudflare.com
-  client-fingerprint: edge
+  servername: worker3.biwir20896.workers.dev
+  network: ws
+  ws-opts:
+    path: /LF5LdoZelHLG07nl
+    headers:
+      Host: worker3.biwir20896.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -425,26 +212,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 17 - Tami
   - 🇬🇧 英国 (United Kingdom) 18 - Tami
   - 🇬🇧 英国 (United Kingdom) 19 - Tami
-  - 🇬🇧 英国 (United Kingdom) 20 - Tami
-  - 🇬🇧 英国 (United Kingdom) 21 - Tami
-  - 🇬🇧 英国 (United Kingdom) 22 - Tami
-  - 🇬🇧 英国 (United Kingdom) 23 - Tami
-  - 🇬🇧 英国 (United Kingdom) 24 - Tami
-  - 🇬🇧 英国 (United Kingdom) 25 - Tami
-  - 🇬🇧 英国 (United Kingdom) 26 - Tami
-  - 🇬🇧 英国 (United Kingdom) 27 - Tami
-  - 🇬🇧 英国 (United Kingdom) 28 - Tami
-  - 🇬🇧 英国 (United Kingdom) 29 - Tami
-  - 🇬🇧 英国 (United Kingdom) 30 - Tami
-  - 🇬🇧 英国 (United Kingdom) 31 - Tami
-  - 🇬🇧 英国 (United Kingdom) 32 - Tami
-  - 🇬🇧 英国 (United Kingdom) 33 - Tami
-  - 🇬🇧 英国 (United Kingdom) 34 - Tami
-  - 🇬🇧 英国 (United Kingdom) 35 - Tami
-  - 🇬🇧 英国 (United Kingdom) 36 - Tami
-  - 🇬🇧 英国 (United Kingdom) 37 - Tami
-  - 🇬🇧 英国 (United Kingdom) 38 - Tami
-  - 🇬🇧 英国 (United Kingdom) 39 - Tami
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -469,25 +236,5 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 17 - Tami
   - 🇬🇧 英国 (United Kingdom) 18 - Tami
   - 🇬🇧 英国 (United Kingdom) 19 - Tami
-  - 🇬🇧 英国 (United Kingdom) 20 - Tami
-  - 🇬🇧 英国 (United Kingdom) 21 - Tami
-  - 🇬🇧 英国 (United Kingdom) 22 - Tami
-  - 🇬🇧 英国 (United Kingdom) 23 - Tami
-  - 🇬🇧 英国 (United Kingdom) 24 - Tami
-  - 🇬🇧 英国 (United Kingdom) 25 - Tami
-  - 🇬🇧 英国 (United Kingdom) 26 - Tami
-  - 🇬🇧 英国 (United Kingdom) 27 - Tami
-  - 🇬🇧 英国 (United Kingdom) 28 - Tami
-  - 🇬🇧 英国 (United Kingdom) 29 - Tami
-  - 🇬🇧 英国 (United Kingdom) 30 - Tami
-  - 🇬🇧 英国 (United Kingdom) 31 - Tami
-  - 🇬🇧 英国 (United Kingdom) 32 - Tami
-  - 🇬🇧 英国 (United Kingdom) 33 - Tami
-  - 🇬🇧 英国 (United Kingdom) 34 - Tami
-  - 🇬🇧 英国 (United Kingdom) 35 - Tami
-  - 🇬🇧 英国 (United Kingdom) 36 - Tami
-  - 🇬🇧 英国 (United Kingdom) 37 - Tami
-  - 🇬🇧 英国 (United Kingdom) 38 - Tami
-  - 🇬🇧 英国 (United Kingdom) 39 - Tami
 rules:
 - MATCH,PROXIES
