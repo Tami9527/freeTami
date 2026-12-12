@@ -6,16 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 LV 01 - Tami",
-        "🇱🇻 LV 02 - Tami"
+        "🇹🇷 土耳其 (Turkey) 01 - Tami",
+        "🇹🇷 土耳其 (Turkey) 02 - Tami",
+        "🇹🇷 土耳其 (Turkey) 03 - Tami",
+        "🇹🇷 土耳其 (Turkey) 04 - Tami"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 LV 01 - Tami",
-        "🇱🇻 LV 02 - Tami"
+        "🇹🇷 土耳其 (Turkey) 01 - Tami",
+        "🇹🇷 土耳其 (Turkey) 02 - Tami",
+        "🇹🇷 土耳其 (Turkey) 03 - Tami",
+        "🇹🇷 土耳其 (Turkey) 04 - Tami"
       ],
       "url": "https://www.google.com/generate_204"
     },
