@@ -6,18 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇬 BG 01 - Tami",
-        "🇧🇬 BG 02 - Tami",
-        "🇧🇬 BG 03 - Tami"
+        "🇮🇪 IE 01 - Tami",
+        "🇮🇪 IE 02 - Tami",
+        "🇮🇪 IE 03 - Tami",
+        "🇮🇪 IE 04 - Tami"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇬 BG 01 - Tami",
-        "🇧🇬 BG 02 - Tami",
-        "🇧🇬 BG 03 - Tami"
+        "🇮🇪 IE 01 - Tami",
+        "🇮🇪 IE 02 - Tami",
+        "🇮🇪 IE 03 - Tami",
+        "🇮🇪 IE 04 - Tami"
       ],
       "url": "https://www.google.com/generate_204"
     },
