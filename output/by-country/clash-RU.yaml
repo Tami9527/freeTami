@@ -4,29 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - Tami
+- name: 🇷🇺 俄罗斯 (Russia) 01 - Tami
   type: vless
-  server: 35.212.159.236
-  port: 59098
-  uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
+  server: 80.66.79.158
+  port: 443
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
-  servername: www.tesla.com
-  client-fingerprint: firefox
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - Tami
+  - 🇷🇺 俄罗斯 (Russia) 01 - Tami
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - Tami
+  - 🇷🇺 俄罗斯 (Russia) 01 - Tami
 rules:
 - MATCH,PROXIES

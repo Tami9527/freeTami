@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - Tami"
+        "🇧🇩 BD 01 - Tami",
+        "🇧🇩 BD 02 - Tami"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - Tami"
+        "🇧🇩 BD 01 - Tami",
+        "🇧🇩 BD 02 - Tami"
       ],
       "url": "https://www.google.com/generate_204"
     },
