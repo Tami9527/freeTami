@@ -14,72 +14,6 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇳🇴 NO 02 - Tami
-  type: vmess
-  server: 82.40.51.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇴 NO 03 - Tami
-  type: vmess
-  server: 82.40.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇴 NO 04 - Tami
-  type: vmess
-  server: 82.40.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.40.51.15
-- name: 🇳🇴 NO 05 - Tami
-  type: vmess
-  server: 82.40.51.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.40.51.17
-- name: 🇳🇴 NO 06 - Tami
-  type: vmess
-  server: 82.40.51.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.40.51.17
-- name: 🇳🇴 NO 07 - Tami
-  type: vmess
-  server: 82.40.51.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: 82.40.51.17
 proxy-groups:
 - name: PROXIES
@@ -87,23 +21,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇳🇴 NO 01 - Tami
-  - 🇳🇴 NO 02 - Tami
-  - 🇳🇴 NO 03 - Tami
-  - 🇳🇴 NO 04 - Tami
-  - 🇳🇴 NO 05 - Tami
-  - 🇳🇴 NO 06 - Tami
-  - 🇳🇴 NO 07 - Tami
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇳🇴 NO 01 - Tami
-  - 🇳🇴 NO 02 - Tami
-  - 🇳🇴 NO 03 - Tami
-  - 🇳🇴 NO 04 - Tami
-  - 🇳🇴 NO 05 - Tami
-  - 🇳🇴 NO 06 - Tami
-  - 🇳🇴 NO 07 - Tami
 rules:
 - MATCH,PROXIES
