@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇩 BD 01 - Tami",
+        "🇧🇩 BD 02 - Tami",
+        "🇧🇩 BD 03 - Tami",
+        "🇧🇩 BD 04 - Tami",
+        "🇧🇩 BD 05 - Tami",
+        "🇧🇩 BD 06 - Tami",
+        "🇧🇩 BD 07 - Tami",
+        "🇧🇩 BD 08 - Tami",
+        "🇧🇩 BD 09 - Tami"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇩 BD 01 - Tami",
+        "🇧🇩 BD 02 - Tami",
+        "🇧🇩 BD 03 - Tami",
+        "🇧🇩 BD 04 - Tami",
+        "🇧🇩 BD 05 - Tami",
+        "🇧🇩 BD 06 - Tami",
+        "🇧🇩 BD 07 - Tami",
+        "🇧🇩 BD 08 - Tami",
+        "🇧🇩 BD 09 - Tami"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
