@@ -6,14 +6,14 @@ log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - Tami
   type: ss
-  server: 178.93.231.18
+  server: 178.94.237.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇦 UA 02 - Tami
   type: ss
-  server: 178.94.237.9
+  server: 178.93.231.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -32,6 +32,13 @@ proxies:
     path: /cdn-cgi/ws
     headers:
       Host: uk1.connectsuite.org
+- name: 🇺🇦 UA 04 - Tami
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,6 +47,7 @@ proxy-groups:
   - 🇺🇦 UA 01 - Tami
   - 🇺🇦 UA 02 - Tami
   - 🇺🇦 UA 03 - Tami
+  - 🇺🇦 UA 04 - Tami
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -48,5 +56,6 @@ proxy-groups:
   - 🇺🇦 UA 01 - Tami
   - 🇺🇦 UA 02 - Tami
   - 🇺🇦 UA 03 - Tami
+  - 🇺🇦 UA 04 - Tami
 rules:
 - MATCH,PROXIES
