@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - Tami"
+        "🇦🇱 AL 01 - Tami",
+        "🇦🇱 AL 02 - Tami",
+        "🇦🇱 AL 03 - Tami",
+        "🇦🇱 AL 04 - Tami",
+        "🇦🇱 AL 05 - Tami"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - Tami"
+        "🇦🇱 AL 01 - Tami",
+        "🇦🇱 AL 02 - Tami",
+        "🇦🇱 AL 03 - Tami",
+        "🇦🇱 AL 04 - Tami",
+        "🇦🇱 AL 05 - Tami"
       ],
       "url": "https://www.google.com/generate_204"
     },
