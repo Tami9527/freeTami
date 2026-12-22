@@ -5,19 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - Tami
-  type: vmess
-  server: 82.110.60.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇦🇹 AT 02 - Tami
   type: vmess
-  server: 95.177.87.46
+  server: 31.77.117.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,7 +24,7 @@ proxies:
   servername: ''
 - name: 🇦🇹 AT 03 - Tami
   type: vmess
-  server: 82.110.60.69
+  server: 82.110.60.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.60.69
+  servername: 82.110.60.60
 - name: 🇦🇹 AT 04 - Tami
   type: vmess
   server: 82.110.60.42
@@ -50,17 +46,6 @@ proxies:
   servername: 82.110.60.42
 - name: 🇦🇹 AT 05 - Tami
   type: vmess
-  server: 82.110.60.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.105
-- name: 🇦🇹 AT 06 - Tami
-  type: vmess
   server: 82.110.60.89
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -70,133 +55,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.110.60.89
-- name: 🇦🇹 AT 07 - Tami
-  type: vmess
-  server: 95.177.87.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 08 - Tami
-  type: ss
-  server: 154.47.19.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 09 - Tami
-  type: ss
-  server: 95.177.87.58
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 10 - Tami
-  type: vmess
-  server: 95.177.87.46
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 11 - Tami
-  type: vmess
-  server: 154.47.19.226
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 12 - Tami
-  type: ss
-  server: 31.77.117.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 13 - Tami
+- name: 🇦🇹 AT 06 - Tami
   type: ss
   server: 154.47.19.33
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇹 AT 14 - Tami
-  type: vmess
-  server: 82.110.60.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.105
-- name: 🇦🇹 AT 15 - Tami
-  type: vmess
-  server: 82.110.60.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.60
-- name: 🇦🇹 AT 16 - Tami
+- name: 🇦🇹 AT 07 - Tami
   type: ss
   server: 31.77.117.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇹 AT 17 - Tami
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 18 - Tami
+- name: 🇦🇹 AT 08 - Tami
   type: ss
   server: 154.47.19.43
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇹 AT 19 - Tami
-  type: vmess
-  server: 95.177.87.46
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 20 - Tami
-  type: vmess
-  server: 154.47.19.45
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 21 - Tami
+- name: 🇦🇹 AT 09 - Tami
   type: vmess
   server: 82.110.60.105
   port: 11371
@@ -207,40 +87,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.110.60.105
-- name: 🇦🇹 AT 22 - Tami
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 23 - Tami
-  type: vmess
-  server: 31.77.117.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 24 - Tami
-  type: vmess
-  server: 82.110.60.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.89
-- name: 🇦🇹 AT 25 - Tami
+- name: 🇦🇹 AT 10 - Tami
   type: vmess
   server: 31.77.117.17
   port: 1270
@@ -251,20 +98,173 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇦🇹 AT 26 - Tami
+- name: 🇦🇹 AT 11 - Tami
+  type: vmess
+  server: 82.110.60.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 12 - Tami
+  type: vmess
+  server: 82.110.60.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.60.69
+- name: 🇦🇹 AT 13 - Tami
   type: ss
   server: 154.47.19.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇹 AT 27 - Tami
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: 🇦🇹 AT 14 - Tami
+  type: vmess
+  server: 95.177.87.46
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 15 - Tami
+  type: vmess
+  server: 95.177.87.46
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 16 - Tami
+  type: vmess
+  server: 95.177.87.46
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 17 - Tami
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 18 - Tami
+  type: ss
+  server: 31.77.117.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 19 - Tami
+  type: vmess
+  server: 154.47.19.226
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 20 - Tami
+  type: vmess
+  server: 82.110.60.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.60.26
+- name: 🇦🇹 AT 21 - Tami
+  type: ss
+  server: 154.47.19.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 22 - Tami
+  type: ss
+  server: 95.177.87.58
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 23 - Tami
+  type: vmess
+  server: 95.177.87.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 24 - Tami
+  type: vmess
+  server: 82.110.60.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.60.26
+- name: 🇦🇹 AT 25 - Tami
+  type: vmess
+  server: 82.110.60.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.60.89
+- name: 🇦🇹 AT 26 - Tami
+  type: vmess
+  server: 154.47.19.45
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 27 - Tami
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
