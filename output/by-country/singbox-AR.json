@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇷 AR 01 - Tami"
+        "🇦🇷 AR 01 - Tami",
+        "🇦🇷 AR 02 - Tami",
+        "🇦🇷 AR 03 - Tami"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇷 AR 01 - Tami"
+        "🇦🇷 AR 01 - Tami",
+        "🇦🇷 AR 02 - Tami",
+        "🇦🇷 AR 03 - Tami"
       ],
       "url": "https://www.google.com/generate_204"
     },

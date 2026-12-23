@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - Tami
-  type: vmess
-  server: 151.247.78.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 93.177.115.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.78.42
 - name: 🇪🇸 西班牙 (Spain) 02 - Tami
   type: ss
   server: 93.177.115.45
@@ -23,22 +19,8 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 03 - Tami
-  type: ss
-  server: 93.177.115.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 04 - Tami
-  type: ss
-  server: 93.177.115.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 05 - Tami
   type: vmess
-  server: 151.247.78.42
+  server: 151.247.78.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -46,28 +28,46 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.78.42
+  servername: ''
+- name: 🇪🇸 西班牙 (Spain) 04 - Tami
+  type: ss
+  server: 93.177.115.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 05 - Tami
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇪🇸 西班牙 (Spain) 06 - Tami
   type: ss
-  server: 93.177.115.72
+  server: 93.177.115.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 07 - Tami
   type: ss
-  server: 93.177.115.81
+  server: 93.177.115.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 08 - Tami
-  type: ss
-  server: 151.247.78.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.247.78.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇪🇸 西班牙 (Spain) 09 - Tami
   type: ss
   server: 108.181.121.170
@@ -77,14 +77,46 @@ proxies:
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 10 - Tami
   type: ss
-  server: 93.177.115.18
+  server: 93.177.115.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 11 - Tami
   type: ss
-  server: 93.177.115.63
+  server: 93.177.115.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 12 - Tami
+  type: vmess
+  server: 80.174.120.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇸 西班牙 (Spain) 13 - Tami
+  type: ss
+  server: 151.247.78.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 14 - Tami
+  type: ss
+  server: 80.174.120.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 15 - Tami
+  type: ss
+  server: 93.177.115.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -105,6 +137,10 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 09 - Tami
   - 🇪🇸 西班牙 (Spain) 10 - Tami
   - 🇪🇸 西班牙 (Spain) 11 - Tami
+  - 🇪🇸 西班牙 (Spain) 12 - Tami
+  - 🇪🇸 西班牙 (Spain) 13 - Tami
+  - 🇪🇸 西班牙 (Spain) 14 - Tami
+  - 🇪🇸 西班牙 (Spain) 15 - Tami
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -121,5 +157,9 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 09 - Tami
   - 🇪🇸 西班牙 (Spain) 10 - Tami
   - 🇪🇸 西班牙 (Spain) 11 - Tami
+  - 🇪🇸 西班牙 (Spain) 12 - Tami
+  - 🇪🇸 西班牙 (Spain) 13 - Tami
+  - 🇪🇸 西班牙 (Spain) 14 - Tami
+  - 🇪🇸 西班牙 (Spain) 15 - Tami
 rules:
 - MATCH,PROXIES
