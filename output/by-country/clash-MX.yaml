@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - Tami
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 02 - Tami
-  type: vmess
-  server: 151.242.20.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 03 - Tami
   type: vmess
   server: 151.242.20.33
   port: 11371
@@ -33,6 +15,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.33
+- name: 🇲🇽 MX 02 - Tami
+  type: vmess
+  server: 151.242.20.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.33
+- name: 🇲🇽 MX 03 - Tami
+  type: ss
+  server: 151.242.20.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇲🇽 MX 04 - Tami
   type: vmess
   server: 151.242.20.8
@@ -46,34 +46,19 @@ proxies:
   servername: ''
 - name: 🇲🇽 MX 05 - Tami
   type: ss
-  server: 151.242.20.27
+  server: 151.242.20.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇲🇽 MX 06 - Tami
-  type: vmess
-  server: 151.242.20.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.33
 - name: 🇲🇽 MX 07 - Tami
-  type: vmess
-  server: 151.242.20.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 08 - Tami
   type: vmess
   server: 151.242.20.24
   port: 11371
@@ -84,31 +69,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 09 - Tami
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 10 - Tami
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 11 - Tami
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -121,10 +81,6 @@ proxy-groups:
   - 🇲🇽 MX 05 - Tami
   - 🇲🇽 MX 06 - Tami
   - 🇲🇽 MX 07 - Tami
-  - 🇲🇽 MX 08 - Tami
-  - 🇲🇽 MX 09 - Tami
-  - 🇲🇽 MX 10 - Tami
-  - 🇲🇽 MX 11 - Tami
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -137,9 +93,5 @@ proxy-groups:
   - 🇲🇽 MX 05 - Tami
   - 🇲🇽 MX 06 - Tami
   - 🇲🇽 MX 07 - Tami
-  - 🇲🇽 MX 08 - Tami
-  - 🇲🇽 MX 09 - Tami
-  - 🇲🇽 MX 10 - Tami
-  - 🇲🇽 MX 11 - Tami
 rules:
 - MATCH,PROXIES
