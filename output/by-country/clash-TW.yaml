@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - Tami
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - Tami
   type: vmess
   server: 136.176.200.15
@@ -25,8 +25,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.200.15
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - Tami
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - Tami
   type: vmess
   server: 136.176.200.6
   port: 11371
@@ -36,8 +43,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.200.6
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - Tami
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - Tami
   type: vmess
   server: 136.176.200.8
   port: 1270
@@ -48,7 +55,51 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - Tami
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - Tami
+  type: vmess
+  server: 136.176.200.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - Tami
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 08 - Tami
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 09 - Tami
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 10 - Tami
   type: vmess
   server: 136.176.200.6
   port: 11371
@@ -59,7 +110,40 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - Tami
+- name: 🇹🇼 中国台湾 (Taiwan) 11 - Tami
+  type: vmess
+  server: 136.176.200.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 12 - Tami
+  type: vmess
+  server: 136.176.200.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 13 - Tami
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 14 - Tami
   type: vmess
   server: 136.176.200.8
   port: 1270
@@ -70,6 +154,115 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇹🇼 中国台湾 (Taiwan) 15 - Tami
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 16 - Tami
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇹🇼 中国台湾 (Taiwan) 17 - Tami
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 18 - Tami
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 19 - Tami
+  type: vless
+  server: 104.17.139.169
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇹🇼 中国台湾 (Taiwan) 20 - Tami
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 中国台湾 (Taiwan) 21 - Tami
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 22 - Tami
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 23 - Tami
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 24 - Tami
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,6 +274,24 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 04 - Tami
   - 🇹🇼 中国台湾 (Taiwan) 05 - Tami
   - 🇹🇼 中国台湾 (Taiwan) 06 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 07 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 08 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 09 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 10 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 11 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 12 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 13 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 14 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 15 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 16 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 17 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 18 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 19 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 20 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 21 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 22 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 23 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 24 - Tami
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -92,5 +303,23 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 04 - Tami
   - 🇹🇼 中国台湾 (Taiwan) 05 - Tami
   - 🇹🇼 中国台湾 (Taiwan) 06 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 07 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 08 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 09 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 10 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 11 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 12 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 13 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 14 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 15 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 16 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 17 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 18 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 19 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 20 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 21 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 22 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 23 - Tami
+  - 🇹🇼 中国台湾 (Taiwan) 24 - Tami
 rules:
 - MATCH,PROXIES
