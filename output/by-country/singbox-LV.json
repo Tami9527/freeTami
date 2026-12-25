@@ -6,22 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 LV 01 - Tami",
-        "🇱🇻 LV 02 - Tami",
-        "🇱🇻 LV 03 - Tami",
-        "🇱🇻 LV 04 - Tami",
-        "🇱🇻 LV 05 - Tami"
+        "🇱🇻 LV 01 - Tami"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 LV 01 - Tami",
-        "🇱🇻 LV 02 - Tami",
-        "🇱🇻 LV 03 - Tami",
-        "🇱🇻 LV 04 - Tami",
-        "🇱🇻 LV 05 - Tami"
+        "🇱🇻 LV 01 - Tami"
       ],
       "url": "https://www.google.com/generate_204"
     },
