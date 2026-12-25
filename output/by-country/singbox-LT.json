@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 SC 01 - Tami"
+        "🇱🇹 LT 01 - Tami",
+        "🇱🇹 LT 02 - Tami",
+        "🇱🇹 LT 03 - Tami"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 SC 01 - Tami"
+        "🇱🇹 LT 01 - Tami",
+        "🇱🇹 LT 02 - Tami",
+        "🇱🇹 LT 03 - Tami"
       ],
       "url": "https://www.google.com/generate_204"
     },
