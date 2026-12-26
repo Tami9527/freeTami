@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - Tami"
+        "🇭🇷 HR 01 - Tami",
+        "🇭🇷 HR 02 - Tami",
+        "🇭🇷 HR 03 - Tami",
+        "🇭🇷 HR 04 - Tami"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - Tami"
+        "🇭🇷 HR 01 - Tami",
+        "🇭🇷 HR 02 - Tami",
+        "🇭🇷 HR 03 - Tami",
+        "🇭🇷 HR 04 - Tami"
       ],
       "url": "https://www.google.com/generate_204"
     },
