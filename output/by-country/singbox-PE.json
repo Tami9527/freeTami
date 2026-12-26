@@ -6,16 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇪 PE 01 - Tami",
-        "🇵🇪 PE 02 - Tami"
+        "🇵🇪 PE 01 - Tami"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇪 PE 01 - Tami",
-        "🇵🇪 PE 02 - Tami"
+        "🇵🇪 PE 01 - Tami"
       ],
       "url": "https://www.google.com/generate_204"
     },
