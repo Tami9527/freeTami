@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇺 澳大利亚 (Australia) 02 - Tami
   type: ss
   server: 158.173.18.209
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 04 - Tami
   type: vmess
   server: 158.173.18.8
@@ -63,13 +63,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 07 - Tami
-  type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 08 - Tami
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -80,6 +73,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇦🇺 澳大利亚 (Australia) 08 - Tami
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 09 - Tami
   type: ss
   server: 158.173.18.9
