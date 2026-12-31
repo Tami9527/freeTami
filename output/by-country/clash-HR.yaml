@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇭🇷 HR 02 - Tami
   type: vmess
   server: 82.47.142.6
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.142.6
+  servername: ''
 - name: 🇭🇷 HR 03 - Tami
   type: vmess
   server: 82.47.142.17
@@ -36,50 +36,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.142.17
+  servername: None
 - name: 🇭🇷 HR 04 - Tami
   type: vmess
-  server: 82.47.142.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇷 HR 05 - Tami
-  type: vmess
   server: 82.47.142.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇷 HR 06 - Tami
-  type: vmess
-  server: 82.47.142.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.47.142.8
-- name: 🇭🇷 HR 07 - Tami
-  type: ss
-  server: 79.127.144.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇷 HR 08 - Tami
-  type: vmess
-  server: 82.47.142.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -97,10 +57,6 @@ proxy-groups:
   - 🇭🇷 HR 02 - Tami
   - 🇭🇷 HR 03 - Tami
   - 🇭🇷 HR 04 - Tami
-  - 🇭🇷 HR 05 - Tami
-  - 🇭🇷 HR 06 - Tami
-  - 🇭🇷 HR 07 - Tami
-  - 🇭🇷 HR 08 - Tami
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -110,9 +66,5 @@ proxy-groups:
   - 🇭🇷 HR 02 - Tami
   - 🇭🇷 HR 03 - Tami
   - 🇭🇷 HR 04 - Tami
-  - 🇭🇷 HR 05 - Tami
-  - 🇭🇷 HR 06 - Tami
-  - 🇭🇷 HR 07 - Tami
-  - 🇭🇷 HR 08 - Tami
 rules:
 - MATCH,PROXIES
