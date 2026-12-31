@@ -74,13 +74,6 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 07 - Tami
-  type: ss
-  server: 136.176.124.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,7 +85,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - Tami
   - 🇷🇺 俄罗斯 (Russia) 05 - Tami
   - 🇷🇺 俄罗斯 (Russia) 06 - Tami
-  - 🇷🇺 俄罗斯 (Russia) 07 - Tami
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -104,6 +96,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - Tami
   - 🇷🇺 俄罗斯 (Russia) 05 - Tami
   - 🇷🇺 俄罗斯 (Russia) 06 - Tami
-  - 🇷🇺 俄罗斯 (Russia) 07 - Tami
 rules:
 - MATCH,PROXIES

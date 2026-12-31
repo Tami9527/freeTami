@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇰🇭 KH 01 - Tami
   type: vmess
-  server: 164.37.216.8
+  server: 164.37.216.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 164.37.216.17
 - name: 🇰🇭 KH 02 - Tami
   type: ss
   server: 164.37.216.18
@@ -24,7 +24,7 @@ proxies:
   udp: true
 - name: 🇰🇭 KH 03 - Tami
   type: vmess
-  server: 164.37.216.8
+  server: 164.37.216.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -46,7 +46,7 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 05 - Tami
   type: vmess
-  server: 164.37.216.17
+  server: 164.37.216.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -65,7 +65,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇰🇭 KH 07 - Tami
   type: vmess
   server: 164.37.216.8
@@ -79,7 +79,7 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 08 - Tami
   type: vmess
-  server: 164.37.216.17
+  server: 164.37.216.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -89,6 +89,28 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇭 KH 09 - Tami
+  type: vmess
+  server: 164.37.216.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇭 KH 10 - Tami
+  type: vmess
+  server: 164.37.216.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇭 KH 11 - Tami
   type: vmess
   server: 164.37.216.17
   port: 1270
@@ -113,6 +135,8 @@ proxy-groups:
   - 🇰🇭 KH 07 - Tami
   - 🇰🇭 KH 08 - Tami
   - 🇰🇭 KH 09 - Tami
+  - 🇰🇭 KH 10 - Tami
+  - 🇰🇭 KH 11 - Tami
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -127,5 +151,7 @@ proxy-groups:
   - 🇰🇭 KH 07 - Tami
   - 🇰🇭 KH 08 - Tami
   - 🇰🇭 KH 09 - Tami
+  - 🇰🇭 KH 10 - Tami
+  - 🇰🇭 KH 11 - Tami
 rules:
 - MATCH,PROXIES
