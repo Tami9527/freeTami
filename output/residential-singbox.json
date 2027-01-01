@@ -6,20 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇷 法国 (France) 01 (家宽) - Tami",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Tami",
-        "🇱🇺 LU 03 (家宽) - Tami",
-        "🇺🇸 美国 (United States) 04 (家宽) - Tami"
+        "🇺🇸 美国 (United States) 01 (家宽) - Tami",
+        "🇱🇺 LU 02 (家宽) - Tami",
+        "🇫🇷 法国 (France) 03 (家宽) - Tami"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇷 法国 (France) 01 (家宽) - Tami",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Tami",
-        "🇱🇺 LU 03 (家宽) - Tami",
-        "🇺🇸 美国 (United States) 04 (家宽) - Tami"
+        "🇺🇸 美国 (United States) 01 (家宽) - Tami",
+        "🇱🇺 LU 02 (家宽) - Tami",
+        "🇫🇷 法国 (France) 03 (家宽) - Tami"
       ],
       "url": "https://www.google.com/generate_204"
     },
